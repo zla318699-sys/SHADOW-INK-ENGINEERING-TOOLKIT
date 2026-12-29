@@ -1,0 +1,1928 @@
+{
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/decals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/decals.md",
+    "blob": "25c2927a0553408e03926cc2681fbc964b29935c"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/references/parallax.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/references/parallax.md",
+    "blob": "109032784fe017b9b6dc0236a6a819f7f1c68550"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/SKILL.md",
+    "blob": "bac6f26070e597fbb13f463067160c372c80410e"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/fog-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/fog-recipes.md",
+    "blob": "66f918746b5aff8594879273627f48787e8533ce"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/references/2d-particles.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/references/2d-particles.md",
+    "blob": "b29ca496f305f434038a3dfee09f4a449e4f4b96"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/environment-and-post.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/environment-and-post.md",
+    "blob": "37682a22a99f9b951e82e1eab26aaf925327d4a0"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/references/custom-drawing.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/references/custom-drawing.md",
+    "blob": "e210ee2a4e59b093e6604c7fdb6c611e4ce67d98"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/common-pitfalls.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/common-pitfalls.md",
+    "blob": "ec5c2bfb12ae3a5afe817504b28d7fdb430a6ecc"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/global-illumination.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/global-illumination.md",
+    "blob": "fda5ac8e59727cb50833cfc3310cd871a9f4afa1"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/SKILL.md",
+    "blob": "18e3fb686dd4b749d975d47bf4d7393397787a6b"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/references/lights-and-shadows.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/references/lights-and-shadows.md",
+    "blob": "7c3a59829daadf3b7408863cafa9b94460bf81af"
+  },
+  "SKILLS/upstream/godotprompter/skills/2d-essentials/references/tilemap.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/2d-essentials/references/tilemap.md",
+    "blob": "b40c8d3cc200076712a51c0d500054641d7d7876"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/godot-4.7-additions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/godot-4.7-additions.md",
+    "blob": "c825a054f33aba9654fcb59254afbecc1646a208"
+  },
+  "SKILLS/upstream/godotprompter/skills/ability-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ability-system/SKILL.md",
+    "blob": "dc9f85f93c0fa4820695f004d3f21eceb4d9ea4f"
+  },
+  "SKILLS/upstream/godotprompter/skills/ability-system/references/ui-binding.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ability-system/references/ui-binding.md",
+    "blob": "71d85faf261c2b4b3c92617a4f902141791fba0c"
+  },
+  "SKILLS/upstream/godotprompter/skills/ability-system/references/stat-modifiers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ability-system/references/stat-modifiers.md",
+    "blob": "d13efe0a8fe6f5782ca6b44f993e1ea73aa27b63"
+  },
+  "SKILLS/upstream/godotprompter/skills/addon-development/references/inspector-plugins.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/addon-development/references/inspector-plugins.md",
+    "blob": "25d55adae554d130a4a40dd53e899f236e2ac71d"
+  },
+  "SKILLS/upstream/godotprompter/skills/addon-development/references/gizmos-deep-dive.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/addon-development/references/gizmos-deep-dive.md",
+    "blob": "c7264bc724d3800750bd3089ac5379b7c8faa566"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/renderer-comparison.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/renderer-comparison.md",
+    "blob": "eb34b504183b623fea6e22d678ac5280f0e01d25"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/lod-and-culling.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/lod-and-culling.md",
+    "blob": "9d01a76189b7c7147b7ee8ec548f826c191495df"
+  },
+  "SKILLS/upstream/godotprompter/skills/addon-development/references/dock-panels.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/addon-development/references/dock-panels.md",
+    "blob": "349cd4a7f138843575c5b5a5b2e6433ee5227d88"
+  },
+  "SKILLS/upstream/godotprompter/skills/3d-essentials/references/materials-and-lighting-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/3d-essentials/references/materials-and-lighting-recipes.md",
+    "blob": "c67a5c1e98b3a60a7ca6e1dec949dc478b36b194"
+  },
+  "SKILLS/upstream/godotprompter/skills/ability-system/references/tags-and-conditions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ability-system/references/tags-and-conditions.md",
+    "blob": "302575e8f95a5d1273798778765b50259287e70d"
+  },
+  "SKILLS/upstream/godotprompter/skills/addon-development/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/addon-development/SKILL.md",
+    "blob": "4ba13276dbb0a2826db8ced56cad0803448d2319"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/patrol-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/patrol-patterns.md",
+    "blob": "6b952bb7a537ccc4489415be6e7c4506d75139d0"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/chase-attack.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/chase-attack.md",
+    "blob": "71ee996d47e3c78cb72135da92d4baa7c9c535eb"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/behavior-trees.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/behavior-trees.md",
+    "blob": "c76439467421af55d847f515e6ff2bb3e7fabf65"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/animation-markers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/animation-markers.md",
+    "blob": "493fc679c35114d78d31bf05d099ad91f9815a36"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/navigation-agent-3d.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/navigation-agent-3d.md",
+    "blob": "6f1788d55727a18403e44376ce3ae28612f00d03"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/SKILL.md",
+    "blob": "15a1fecb016e3fca6a940c6263e3d91a2d43660d"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/SKILL.md",
+    "blob": "97daebfb3ee02625c1e1a2e2ff4c6f81b4c95ee4"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/blend-spaces.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/blend-spaces.md",
+    "blob": "b7d98dd1dcdfd0cc8aeae72f5dcf34915550b82f"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/steering-behaviors.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/steering-behaviors.md",
+    "blob": "387d40dd1eef25989932f0aa12431fea5fc75d58"
+  },
+  "SKILLS/upstream/godotprompter/skills/addon-development/references/testing-plugins.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/addon-development/references/testing-plugins.md",
+    "blob": "c511c31c3e2b52b1a08ea5160270ecf18b547781"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/bone-constraints.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/bone-constraints.md",
+    "blob": "812bb2fefb38cdd13fba6336a25f7632432d4c84"
+  },
+  "SKILLS/upstream/godotprompter/skills/ai-navigation/references/async-baking.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/ai-navigation/references/async-baking.md",
+    "blob": "a9ca953a62990f35e46a7a62388e2abcd7af71a0"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/ik-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/ik-recipes.md",
+    "blob": "df8927918aa6c2e0ae5f125f08ae82b7b3a1fd3d"
+  },
+  "SKILLS/upstream/godotprompter/skills/assets-pipeline/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/assets-pipeline/SKILL.md",
+    "blob": "996ba4e1dfca9bcd8e3d87135f444b57dd391528"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/state-machine-examples.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/state-machine-examples.md",
+    "blob": "fcc93661e3738edaab8c6506fb9018394018acba"
+  },
+  "SKILLS/upstream/godotprompter/skills/audio-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/audio-system/SKILL.md",
+    "blob": "518ccc054fb6b2c3ad457ec4a7c7ed873fb3ca0e"
+  },
+  "SKILLS/upstream/godotprompter/skills/assets-pipeline/references/animation-import.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/assets-pipeline/references/animation-import.md",
+    "blob": "0cd919da05d142317edbd9c69d72677e11b6fa23"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/common-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/common-recipes.md",
+    "blob": "9f45e0f4ce3597f228c731159b7677ae6d3a2414"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/ik-solver-comparison.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/ik-solver-comparison.md",
+    "blob": "b11ca0964e5664e486739825a9f6b21668676c25"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/sprite-animation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/sprite-animation.md",
+    "blob": "e1b4b1e2fbc4f2ef82632da39d3e2c7c4c9f6a5c"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/retargeting.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/retargeting.md",
+    "blob": "73075481bfd48224c20f4525d3f5c50ca8f8e55d"
+  },
+  "SKILLS/upstream/godotprompter/skills/assets-pipeline/references/runtime-resource-loading.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/assets-pipeline/references/runtime-resource-loading.md",
+    "blob": "1743d7ed589a03b7311773fe22ef90f91cd85652"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/skeleton-modifiers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/skeleton-modifiers.md",
+    "blob": "da3e9a4bd3fd8b5ffa6a4b9d85da939eb49eefdf"
+  },
+  "SKILLS/upstream/godotprompter/skills/animation-system/references/common-pitfalls.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/animation-system/references/common-pitfalls.md",
+    "blob": "945cab0f5d6a677ffbd8d5b6da9fcf84e66f62d8"
+  },
+  "SKILLS/upstream/godotprompter/skills/audio-system/references/music-manager.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/audio-system/references/music-manager.md",
+    "blob": "531e2605b00091c2c4a94a6d78284bfb603c6b2a"
+  },
+  "SKILLS/upstream/godotprompter/skills/camera-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/camera-system/SKILL.md",
+    "blob": "2c429a319bc2578740ae7d8b9b915241d51b1499"
+  },
+  "SKILLS/upstream/godotprompter/skills/camera-system/references/split-screen.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/camera-system/references/split-screen.md",
+    "blob": "f9416787f015864c7990d64b5cb84fbccdd3d46d"
+  },
+  "SKILLS/upstream/godotprompter/skills/audio-system/references/interactive-music.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/audio-system/references/interactive-music.md",
+    "blob": "67daba595dec5d5089953a7ffc181c64ff57bd75"
+  },
+  "SKILLS/upstream/godotprompter/skills/component-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/component-system/SKILL.md",
+    "blob": "e23f13ed91a9917169fbfa23eea9367b3034935e"
+  },
+  "SKILLS/upstream/godotprompter/skills/beehave/references/custom-nodes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/beehave/references/custom-nodes.md",
+    "blob": "e33e4b5e5fb977f47c927ac7c10ec2f1a05b1f36"
+  },
+  "SKILLS/upstream/godotprompter/skills/audio-system/references/audio-settings.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/audio-system/references/audio-settings.md",
+    "blob": "c5a4db0d5db902753bea559aaa14022c77fe2c84"
+  },
+  "SKILLS/upstream/godotprompter/skills/beehave/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/beehave/SKILL.md",
+    "blob": "0f74449e7d1f7616a53ed5e3e9fd5d67ff6c61f0"
+  },
+  "SKILLS/upstream/godotprompter/skills/camera-system/references/camera3d-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/camera-system/references/camera3d-patterns.md",
+    "blob": "a852b584a1414be2ed9978bedfad288da61d3d96"
+  },
+  "SKILLS/upstream/godotprompter/skills/audio-system/references/sfx-pooling.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/audio-system/references/sfx-pooling.md",
+    "blob": "0f0113d48aec7182bb18912c6f8797a35b19ba1f"
+  },
+  "SKILLS/upstream/godotprompter/skills/camera-system/references/transitions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/camera-system/references/transitions.md",
+    "blob": "ae18c6ca08086dff4a0dc15336759c7d96be4c1a"
+  },
+  "SKILLS/upstream/godotprompter/skills/camera-system/references/camera-zones.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/camera-system/references/camera-zones.md",
+    "blob": "aca50c837f7a7497d0aa01cb2255d84cc11a72a4"
+  },
+  "SKILLS/upstream/godotprompter/skills/dedicated-server/references/server-config.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dedicated-server/references/server-config.md",
+    "blob": "eaf866b5f6c66e46323fc203c59d6955abf55cd2"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-signals/references/awaiting-signals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-signals/references/awaiting-signals.md",
+    "blob": "e9f9d1d22099979daa3e695179dc92e518a3c37d"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-signals/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-signals/SKILL.md",
+    "blob": "8a0e8a4bf35aba8f1d513ae95ae2d4ba33230b6a"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-signals/references/custom-signal-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-signals/references/custom-signal-patterns.md",
+    "blob": "e738acc11e3bf8238d45eb6d15cc634487495a38"
+  },
+  "SKILLS/upstream/godotprompter/skills/dedicated-server/references/match-flow.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dedicated-server/references/match-flow.md",
+    "blob": "ec4b8e35d227e480ad6885317bc5ce5525593a3a"
+  },
+  "SKILLS/upstream/godotprompter/skills/dedicated-server/references/lobby-management.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dedicated-server/references/lobby-management.md",
+    "blob": "d5643596c1324740111baf49e50a7883d40433c1"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-signals/references/connecting-gdscript-signals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-signals/references/connecting-gdscript-signals.md",
+    "blob": "ec96ea044bb779159957c458fa97236ab3cfcf77"
+  },
+  "SKILLS/upstream/godotprompter/skills/dedicated-server/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dedicated-server/SKILL.md",
+    "blob": "b63e958b4d2e6fc847636aae05703bdc1fa0bba0"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-godot/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-godot/SKILL.md",
+    "blob": "aa186adebe273c9eff99677dc83b1db705b34d84"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-signals/references/disconnecting.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-signals/references/disconnecting.md",
+    "blob": "3e47e5ae241fe4eb0d79ee05dfe269bae19eb6bf"
+  },
+  "SKILLS/upstream/godotprompter/skills/dedicated-server/references/deployment.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dedicated-server/references/deployment.md",
+    "blob": "be37f4e98cca00985130e968494aeeab8de96af0"
+  },
+  "SKILLS/upstream/godotprompter/skills/csharp-godot/references/gdscript-interop.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/csharp-godot/references/gdscript-interop.md",
+    "blob": "d7103b6e8f4d801213fd699d70864531c481e05a"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/references/export-injection.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/references/export-injection.md",
+    "blob": "88c0f28856c31175d4cf916207143ca204218114"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-manager/references/migrating-from-3.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-manager/references/migrating-from-3.md",
+    "blob": "376beb59d94cb8ad7d20a09f394734b94eeb4c20"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/references/testing-with-di.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/references/testing-with-di.md",
+    "blob": "72ec9054428d958c1d28a8a0c9c1f3be811f6449"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/references/service-locator.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/references/service-locator.md",
+    "blob": "b57cdf3213cdb1ccc1c862f4d5950ead84f083d9"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/SKILL.md",
+    "blob": "1db5ca8d7488898f6f9286622e1dca5e39e326e0"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/references/branching-and-conditions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/references/branching-and-conditions.md",
+    "blob": "c6538cfeb78d2b32a674108ca0823daced75f318"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/references/autoloads.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/references/autoloads.md",
+    "blob": "3e9d8388ab52f0f7cd5f8d8a16afb0562906469b"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/SKILL.md",
+    "blob": "ae9a5a40d16cbe89f7a250e91e399b0e37e5d51b"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/references/dialogue-manager.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/references/dialogue-manager.md",
+    "blob": "8d3e4c953fe4fc9db8ad1c74682de11b013aaa61"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-manager/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-manager/SKILL.md",
+    "blob": "95a785a7f95b7b788f611191f96ca71537ad4b4e"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-manager/references/skippable-mutations.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-manager/references/skippable-mutations.md",
+    "blob": "766c209523862248664760bc4f0e8220f0ac8285"
+  },
+  "SKILLS/upstream/godotprompter/skills/dependency-injection/references/scene-injection.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dependency-injection/references/scene-injection.md",
+    "blob": "5784da6acce76c31f67e770158e558ff3097ecc1"
+  },
+  "SKILLS/upstream/godotprompter/skills/event-bus/references/testing.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/event-bus/references/testing.md",
+    "blob": "e9232ce53c05cf1cc128f6e0adc902d2cdded666"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/references/ci-cd-github-actions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/references/ci-cd-github-actions.md",
+    "blob": "b2c5dac8f4b71c9a7460a4449f14b53e5a8f9afa"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/references/external-formats.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/references/external-formats.md",
+    "blob": "91cd825dbd5bbf82e0094c6c9dfc951f60f8a3b7"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/references/versioning.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/references/versioning.md",
+    "blob": "e3a0efc404c5cead10df0638623cee1bcd957ef7"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/references/steam-release-planning.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/references/steam-release-planning.md",
+    "blob": "8706a8632f54070a4c984997bae0b844fe65b5f7"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/references/variable-interpolation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/references/variable-interpolation.md",
+    "blob": "5177607b619c23f8715900ea80f36759cb72f2bb"
+  },
+  "SKILLS/upstream/godotprompter/skills/event-bus/references/typed-signals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/event-bus/references/typed-signals.md",
+    "blob": "99e182b94f882dd0dedd5cc0d1513c3dbfbb7662"
+  },
+  "SKILLS/upstream/godotprompter/skills/event-bus/references/anti-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/event-bus/references/anti-patterns.md",
+    "blob": "48b45d1ce6d7514d5b5d5629116c760268853385"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/references/distribution-itch-steam.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/references/distribution-itch-steam.md",
+    "blob": "d2b9f09a81e022cd94015e874149afbfa733e4a7"
+  },
+  "SKILLS/upstream/godotprompter/skills/dialogue-system/references/ui-presentation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/dialogue-system/references/ui-presentation.md",
+    "blob": "f13af91d232b351ff547eeaf0b32e1d5111c4719"
+  },
+  "SKILLS/upstream/godotprompter/skills/event-bus/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/event-bus/SKILL.md",
+    "blob": "261b9baaa1a832f8529495f26c4ff2e8d69dc5d9"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/SKILL.md",
+    "blob": "d1d37f62c0844f7d225153d763371211422ee16d"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdextension/references/debugging-native.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdextension/references/debugging-native.md",
+    "blob": "2412fb157404567b3a7823891411f7a8a65f8406"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdextension/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdextension/SKILL.md",
+    "blob": "6aed17dcb609178104246e1a6556f89380c0088c"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-advanced/references/profiler-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-advanced/references/profiler-recipes.md",
+    "blob": "e83db7fd5e4d976dd652a23ba2689812f64f0528"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-advanced/references/metaprogramming-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-advanced/references/metaprogramming-recipes.md",
+    "blob": "b11c3d4109fdfe11cb9eb5344714c46639dcab1b"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/export-annotations.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/export-annotations.md",
+    "blob": "680b2e8b3abb00f9eab247414b7f0875736479c8"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-advanced/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-advanced/SKILL.md",
+    "blob": "9910584ca55ecf250fdd309f7f56ce31af0beba5"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/SKILL.md",
+    "blob": "8e7b8fed51313f01e929e89ea0dd169a29df18b0"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdextension/references/rust-gdext.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdextension/references/rust-gdext.md",
+    "blob": "e5b4768579e2643805ad9325fb20e472bcbe6ce9"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/abstract-classes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/abstract-classes.md",
+    "blob": "a700508920d697b2a6b49c86c32844abdd3b824f"
+  },
+  "SKILLS/upstream/godotprompter/skills/export-pipeline/references/windows-resource-editing.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/export-pipeline/references/windows-resource-editing.md",
+    "blob": "5abeabe6f83acbab5b63622163b138eb0e886988"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/common-idioms.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/common-idioms.md",
+    "blob": "70a0a8bd28fedf1571a8f9780722c78da075bff8"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-advanced/references/tool-script-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-advanced/references/tool-script-recipes.md",
+    "blob": "656f94d82afe28793519898a3f780a7a15545258"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-debugging/references/systematic-method.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-debugging/references/systematic-method.md",
+    "blob": "5ecc3884fd6beebe7d343f2115b9b2cf3b1976a9"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-debugging/references/scene-tree-debugging.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-debugging/references/scene-tree-debugging.md",
+    "blob": "2406f95ef31cf245e05d80faeaf3ecace5852255"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-debugging/references/performance-debugging.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-debugging/references/performance-debugging.md",
+    "blob": "68eaee3ced00b224bbbec5088e50823f9c2a7b34"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-code-review/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-code-review/SKILL.md",
+    "blob": "ab754b42ab127a89a402f41bd2e6d332df6dce5d"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-brainstorming/references/example-chest.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-brainstorming/references/example-chest.md",
+    "blob": "820b6748f707db4b90671be26121d19b05c89f12"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-brainstorming/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-brainstorming/SKILL.md",
+    "blob": "723088d2ebc75581ec73edb2592081f4fbc42cfe"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/variadic-functions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/variadic-functions.md",
+    "blob": "c845327d3b1db6fd9ae976f8bbf0803aef11c724"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-debugging/references/signal-tracing.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-debugging/references/signal-tracing.md",
+    "blob": "f4ffc3d27083eb52a486489bdda05648f882df5a"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-brainstorming/references/node-selection.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-brainstorming/references/node-selection.md",
+    "blob": "7ccba3bab8a6dfd4e152c751f00ae2eb05132fa0"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/lambda-functions.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/lambda-functions.md",
+    "blob": "f9ab94dd714bc1f86fa7b6f1758be0732dd12d32"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-debugging/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-debugging/SKILL.md",
+    "blob": "1e80c70a57988ff848911f883bedd1c6844b7efa"
+  },
+  "SKILLS/upstream/godotprompter/skills/gdscript-patterns/references/super-in-virtual-methods.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/gdscript-patterns/references/super-in-virtual-methods.md",
+    "blob": "f99da20d0a47c83a2fd5ce062b1970245e705b34"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-testing/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-testing/SKILL.md",
+    "blob": "66b80e56b16563e42057d2a84e4316a511558ffd"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-optimization/references/draw-calls.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-optimization/references/draw-calls.md",
+    "blob": "93e1a403d332aa9a447b07345c2640dae03c0a0b"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-testing/references/running-tests.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-testing/references/running-tests.md",
+    "blob": "165672c169c24201589a35cd6a1326d00fda882d"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-optimization/references/physics-tuning.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-optimization/references/physics-tuning.md",
+    "blob": "f6a0a7d1f4cce152d7e5ee6207f0e93b14e5c6c4"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-mentor/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-mentor/SKILL.md",
+    "blob": "7c60ea8b84a830409beaff133a5cba8410e66bde"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-mentor/references/editor-navigation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-mentor/references/editor-navigation.md",
+    "blob": "923a88f71c9f886fdcb142939b92b0d9d6bce427"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-project-setup/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-project-setup/SKILL.md",
+    "blob": "2a31f9e37d51f94972df9fe75b643c10eaeea2b5"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-optimization/references/memory-management.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-optimization/references/memory-management.md",
+    "blob": "27139e0db4f9e0e23934947defb1ab124928ef85"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-grill/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-grill/SKILL.md",
+    "blob": "f717191306ed0d7ce4578284d074ba432503eefe"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-optimization/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-optimization/SKILL.md",
+    "blob": "e43a2fdf7d90f67ffc713136370612421fc86fee"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-mentor/references/editor-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-mentor/references/editor-recipes.md",
+    "blob": "a796d595372d4878659df20f222b5d983aa6ac31"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-optimization/references/cpu-bottlenecks.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-optimization/references/cpu-bottlenecks.md",
+    "blob": "ac283f4cbd59c8074b73aae4101ed70b7105df9f"
+  },
+  "SKILLS/upstream/godotprompter/skills/hud-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/hud-system/SKILL.md",
+    "blob": "afd2b0fa6743ace883a951cdd3da173aed4094a9"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/anchors-in-code.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/anchors-in-code.md",
+    "blob": "ff42542aaed170fbfa34f4bf3bf47ac9f95070e4"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/focus-and-navigation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/focus-and-navigation.md",
+    "blob": "78faf77ca3400e569795d1ae577273849247e93d"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/foldable-container.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/foldable-container.md",
+    "blob": "a2a8c5396525d2e880988e5e57907301e2e1c278"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/ui-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/ui-patterns.md",
+    "blob": "aead49067257405fdc6b3fc32dcebc2c4099f3c8"
+  },
+  "SKILLS/upstream/godotprompter/skills/hud-system/references/damage-numbers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/hud-system/references/damage-numbers.md",
+    "blob": "26d4892ec9d72361fa33a9bfbf7924de0d30de92"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/theme-system.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/theme-system.md",
+    "blob": "972a42f1640f1751f37743a54096c1c9341e4a06"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-testing/references/tdd-workflow.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-testing/references/tdd-workflow.md",
+    "blob": "2ac68f40b88ac3d8a94b735a75a433311c995b4e"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/SKILL.md",
+    "blob": "dbbe8b6946189d0f3d05183554e6ccd08987ec1b"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-ui/references/signals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-ui/references/signals.md",
+    "blob": "330a5601a3c944fa797edfae573675da2708dd0d"
+  },
+  "SKILLS/upstream/godotprompter/skills/godot-testing/references/testing-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/godot-testing/references/testing-patterns.md",
+    "blob": "4d7310dab37e28fa8e1138db99dd333d127582ce"
+  },
+  "SKILLS/upstream/godotprompter/skills/hud-system/references/interaction-prompts.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/hud-system/references/interaction-prompts.md",
+    "blob": "2e81ae46e8f102c6aaeadd82b90dedbfd9ec7ec5"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/action-rebinding.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/action-rebinding.md",
+    "blob": "0be173ef1fcbcfd9cfc30e14a1f941d91d2c6339"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/touch.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/touch.md",
+    "blob": "acb1a4472409a037f379fd899ab9c4d14e0ed17b"
+  },
+  "SKILLS/upstream/godotprompter/skills/hud-system/references/notifications.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/hud-system/references/notifications.md",
+    "blob": "720569b2b334a314042db92205fd11a248f74522"
+  },
+  "SKILLS/upstream/godotprompter/skills/inventory-system/references/equipment.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/inventory-system/references/equipment.md",
+    "blob": "898f27d418883f1c40de6cf3a65b7d795abea708"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/mouse.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/mouse.md",
+    "blob": "faadca4282051e224437a1e2d6fe521556c3b63c"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/event-propagation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/event-propagation.md",
+    "blob": "92a6017bab5c81463dda6085163e9ebd20e08069"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/gamepad.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/gamepad.md",
+    "blob": "7034a9b2ee798337a0eed26809dea6e936844b2a"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/SKILL.md",
+    "blob": "ada29a1b68ccd3a3b9b112924967c59c00204c4c"
+  },
+  "SKILLS/upstream/godotprompter/skills/hud-system/references/minimap.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/hud-system/references/minimap.md",
+    "blob": "77289ddbd0c06b7287f65df2ff9f7b444106f2a1"
+  },
+  "SKILLS/upstream/godotprompter/skills/input-handling/references/input-buffering.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/input-handling/references/input-buffering.md",
+    "blob": "d34b111252a625b8ad30fb12298ff47693c02fec"
+  },
+  "SKILLS/upstream/godotprompter/skills/inventory-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/inventory-system/SKILL.md",
+    "blob": "7a6c0f4cbba51811e364a3c3ad1ace7383b15593"
+  },
+  "SKILLS/upstream/godotprompter/skills/inventory-system/references/core-classes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/inventory-system/references/core-classes.md",
+    "blob": "b71e8fabee0c9b95fc28ee9dd0c409b6094c2470"
+  },
+  "SKILLS/upstream/godotprompter/skills/math-essentials/references/curves-and-paths.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/math-essentials/references/curves-and-paths.md",
+    "blob": "1c1bb9d97b581565e0d00bbe9aae06a819f6f9c4"
+  },
+  "SKILLS/upstream/godotprompter/skills/inventory-system/references/serialization.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/inventory-system/references/serialization.md",
+    "blob": "a03eb13509cf3575c43ed69b4290add6a57edc1d"
+  },
+  "SKILLS/upstream/godotprompter/skills/limboai/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/limboai/SKILL.md",
+    "blob": "b46dfa574050709a9dd5ea72b9c24aee9b14684f"
+  },
+  "SKILLS/upstream/godotprompter/skills/localization/references/rtl-support.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/localization/references/rtl-support.md",
+    "blob": "5b6b4aaaf16f674346fcb7c60b324040a222f5a2"
+  },
+  "SKILLS/upstream/godotprompter/skills/localization/references/editor-preview.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/localization/references/editor-preview.md",
+    "blob": "36dd327448fbfbb3be87423b574f880cad21ebf1"
+  },
+  "SKILLS/upstream/godotprompter/skills/math-essentials/references/game-math-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/math-essentials/references/game-math-recipes.md",
+    "blob": "eeacda22692214edf18efaf64f9349400bb9f6e7"
+  },
+  "SKILLS/upstream/godotprompter/skills/limboai/references/hsm.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/limboai/references/hsm.md",
+    "blob": "1fb6dd5a2d90da9ec2ca8fdc37691a86e6bb9d14"
+  },
+  "SKILLS/upstream/godotprompter/skills/math-essentials/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/math-essentials/SKILL.md",
+    "blob": "9545bf457803ead0f2fc780635c53e0ab6ca2bdb"
+  },
+  "SKILLS/upstream/godotprompter/skills/inventory-system/references/ui-binding.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/inventory-system/references/ui-binding.md",
+    "blob": "1c25f9d8b8071fc00521522eb7c193bbbbb7595c"
+  },
+  "SKILLS/upstream/godotprompter/skills/localization/references/locale-formatting.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/localization/references/locale-formatting.md",
+    "blob": "f6b39408569e31a8de79987c15f7d1ce10aacde5"
+  },
+  "SKILLS/upstream/godotprompter/skills/localization/references/csv-plural-context.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/localization/references/csv-plural-context.md",
+    "blob": "6d496eb2514882d481ead7becfc7ded1798e7051"
+  },
+  "SKILLS/upstream/godotprompter/skills/localization/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/localization/SKILL.md",
+    "blob": "db1f8a397d94b5a96f5fd65f36ce2f97aebe4a90"
+  },
+  "SKILLS/upstream/godotprompter/skills/math-essentials/references/random-numbers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/math-essentials/references/random-numbers.md",
+    "blob": "daa8421d0237e30a11ca0dad106897a5d5e92cf8"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-basics/references/enet-setup.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-basics/references/enet-setup.md",
+    "blob": "73401dea12b3e5cf00d83f2b15d9e8cfda256929"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-basics/references/disconnect-handling.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-basics/references/disconnect-handling.md",
+    "blob": "24de1bae567d2ee0110e5f2488b943ee398c6e3d"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-basics/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-basics/SKILL.md",
+    "blob": "1a08f25682f427b11ca3b72b04f1784c805baeb4"
+  },
+  "SKILLS/upstream/godotprompter/skills/mobile-development/references/iap-and-ads.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/mobile-development/references/iap-and-ads.md",
+    "blob": "5dfa6de2eee4e0274d458885dd137b8384f87c4c"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-basics/references/spawning-networked-objects.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-basics/references/spawning-networked-objects.md",
+    "blob": "82c84f45df33a1a78c14131739cd14210b196116"
+  },
+  "SKILLS/upstream/godotprompter/skills/mobile-development/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/mobile-development/SKILL.md",
+    "blob": "4897461d1c3f331c1ca5ea73610db94710835dee"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-sync/references/bandwidth-optimization.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-sync/references/bandwidth-optimization.md",
+    "blob": "11a360f9cfebd6a5f6a4da24bdf569cdde9eb37c"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-sync/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-sync/SKILL.md",
+    "blob": "21e060344a0d4f4fad82edafe019d4ed47283b5c"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-basics/references/player-join-flow.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-basics/references/player-join-flow.md",
+    "blob": "7ec0154f62b6b67c345d439630f7d28287b162d4"
+  },
+  "SKILLS/upstream/godotprompter/skills/mobile-development/references/plugins.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/mobile-development/references/plugins.md",
+    "blob": "e3a4e17d26b8abff3207aac78590e9aa200918f4"
+  },
+  "SKILLS/upstream/godotprompter/skills/mobile-development/references/crash-debugging.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/mobile-development/references/crash-debugging.md",
+    "blob": "da7c8b0f08b54ff7aef1255046e4cb35a7bc1f0c"
+  },
+  "SKILLS/upstream/godotprompter/skills/multithreading/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multithreading/SKILL.md",
+    "blob": "ae36caa0306dbc10e832138b0be40443a2d84389"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-sync/references/client-prediction.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-sync/references/client-prediction.md",
+    "blob": "0865b0d1564215140e7dd094b8cf381205f34f4c"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/subemitters.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/subemitters.md",
+    "blob": "084d242dabb4306a37f4d217acef2f6d62de27ea"
+  },
+  "SKILLS/upstream/godotprompter/skills/multithreading/references/pitfalls.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multithreading/references/pitfalls.md",
+    "blob": "38283d8dfd69d5285d48e83322aed83438cf85a7"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/flipbook-animation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/flipbook-animation.md",
+    "blob": "fefef27cfb2c630853cbd6368155a282f37da83c"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/performance-and-pitfalls.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/performance-and-pitfalls.md",
+    "blob": "4dd7778afef875e6d1a7ef2bce1414995050f499"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/attractors-and-collision.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/attractors-and-collision.md",
+    "blob": "5ad3f30f584c3aa2182cb71b6ef56c1bf5b173e8"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-sync/references/lag-compensation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-sync/references/lag-compensation.md",
+    "blob": "f58334f0b85eeea62a319ca5024441247babd0ad"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/SKILL.md",
+    "blob": "aba905dc7dc223f7db4f38041777806e4a952228"
+  },
+  "SKILLS/upstream/godotprompter/skills/multiplayer-sync/references/interpolation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/multiplayer-sync/references/interpolation.md",
+    "blob": "1445ea04a6979f0e16b42fe563283802608fc757"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/process-material-basics.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/process-material-basics.md",
+    "blob": "fa8a585991e34645bd8d8901a53ccc23059d0f88"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/trails.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/trails.md",
+    "blob": "9c3bed08b14990f508c04779e5e9815e205c6f96"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/SKILL.md",
+    "blob": "fa839b419c1ada69bc072369304099b4185356a0"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/raycasting-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/raycasting-recipes.md",
+    "blob": "47adeab14495250fbce92309296ca011f0ea6a8d"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/jolt-differences.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/jolt-differences.md",
+    "blob": "715cc190109a65a4fac0bb77e9781ac53de4ab4c"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/ragdoll-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/ragdoll-recipes.md",
+    "blob": "2dd7bbc8f6b782b98e0ac9c38bb72ff74b65ddd6"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/interpolation-tuning.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/interpolation-tuning.md",
+    "blob": "f2f74172ec8a823cd8a662826aa13c0505f595b3"
+  },
+  "SKILLS/upstream/godotprompter/skills/phantom-camera/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/phantom-camera/SKILL.md",
+    "blob": "26562b1fc601656a68061498d9540bbaeb512f04"
+  },
+  "SKILLS/upstream/godotprompter/skills/particles-vfx/references/vfx-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/particles-vfx/references/vfx-recipes.md",
+    "blob": "cba8a3e1d80f912b7866ab0ee241aa194114a9a1"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/interpolation-camera.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/interpolation-camera.md",
+    "blob": "ed388e5766e21de211eea6aa5c9c7003be9dd43e"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/collision-shapes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/collision-shapes.md",
+    "blob": "21b2bbea91bbad76f80b8d40208bf58d7b64a52a"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/collision-layers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/collision-layers.md",
+    "blob": "4aa827c411c673a1157f3db2cebf92abf958bec6"
+  },
+  "SKILLS/upstream/godotprompter/skills/phantom-camera/references/follow-modes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/phantom-camera/references/follow-modes.md",
+    "blob": "b69ec13503ae3b671b7e494e798d0dc3c408b091"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/area-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/area-recipes.md",
+    "blob": "b3706e82d797aaf03ebbea871453d82d17306a59"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/staticbody-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/staticbody-recipes.md",
+    "blob": "350e9100873b827df79e74a94317d779539bac41"
+  },
+  "SKILLS/upstream/godotprompter/skills/player-controller/references/common-movement-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/player-controller/references/common-movement-recipes.md",
+    "blob": "96c0c451f23abdfbf3ea49bd2bd44ea745a730d2"
+  },
+  "SKILLS/upstream/godotprompter/skills/player-controller/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/player-controller/SKILL.md",
+    "blob": "2208d72176e24a80cda8df84cc5f38186105654d"
+  },
+  "SKILLS/upstream/godotprompter/skills/popochiu/references/gui.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/popochiu/references/gui.md",
+    "blob": "eb97b2666e8be1afc75e61254148152fbdfd757d"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/troubleshooting.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/troubleshooting.md",
+    "blob": "0cc6d4a9dbd81b8d8ec2c4897dde4a648f0d418d"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/softbody-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/softbody-recipes.md",
+    "blob": "16a227258a54b3832d4c99b43ed3ecbdf836b7c6"
+  },
+  "SKILLS/upstream/godotprompter/skills/popochiu/references/inventory.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/popochiu/references/inventory.md",
+    "blob": "37703c8d60cb528bb99f7794db6ad18615afb688"
+  },
+  "SKILLS/upstream/godotprompter/skills/popochiu/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/popochiu/SKILL.md",
+    "blob": "33831e71a9e484c048b171efec81c99f9dcc8e9a"
+  },
+  "SKILLS/upstream/godotprompter/skills/popochiu/references/pipeline.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/popochiu/references/pipeline.md",
+    "blob": "c2ef4f935c900a0e7afa53650f19a30a9a3c8690"
+  },
+  "SKILLS/upstream/godotprompter/skills/procedural-generation/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/procedural-generation/SKILL.md",
+    "blob": "c3e9b387b07b4e753681c778544fdd0434b01dd5"
+  },
+  "SKILLS/upstream/godotprompter/skills/physics-system/references/rigidbody-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/physics-system/references/rigidbody-recipes.md",
+    "blob": "f721d6cab29d3eba50d2be6c307b601d41467a77"
+  },
+  "SKILLS/upstream/godotprompter/skills/popochiu/references/dialogs.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/popochiu/references/dialogs.md",
+    "blob": "dc25a2939965eb589765c8b8ca9c97b1560992e3"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/references/configuration-pattern.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/references/configuration-pattern.md",
+    "blob": "3ab2d7fac7c9af66cb1cadd4f1ebd86a9a61145b"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/references/saving-resources.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/references/saving-resources.md",
+    "blob": "e785ef082364551fd11202964f373ac5ce4426f3"
+  },
+  "SKILLS/upstream/godotprompter/skills/procedural-generation/references/wave-function-collapse.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/procedural-generation/references/wave-function-collapse.md",
+    "blob": "4423d0c9386303810fc9326d254475f90ca83e62"
+  },
+  "SKILLS/upstream/godotprompter/skills/procedural-generation/references/cellular-automata.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/procedural-generation/references/cellular-automata.md",
+    "blob": "1d6d61fbbd769ec0fdb32d493fd747f4134cc486"
+  },
+  "SKILLS/upstream/godotprompter/skills/rendering-pipeline/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/rendering-pipeline/SKILL.md",
+    "blob": "11c7db76287d1a7cc7808d2f9e55e9cb3851518f"
+  },
+  "SKILLS/upstream/godotprompter/skills/rendering-pipeline/references/subviewports.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/rendering-pipeline/references/subviewports.md",
+    "blob": "1976d27e04199f74cd8f7976f61fc60a44537b61"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/references/collections.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/references/collections.md",
+    "blob": "5212aab852ee55ccc03b929a52027ffbc6a055d7"
+  },
+  "SKILLS/upstream/godotprompter/skills/procedural-generation/references/bsp-dungeons.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/procedural-generation/references/bsp-dungeons.md",
+    "blob": "839e7c3547dc8209c45c30fcb3abaffc858e4a47"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/references/editor-integration.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/references/editor-integration.md",
+    "blob": "2bab71e5ba3c4fcb2ee2b040d0c3ea1031dcac46"
+  },
+  "SKILLS/upstream/godotprompter/skills/procedural-generation/references/noise-generation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/procedural-generation/references/noise-generation.md",
+    "blob": "967b95d182ed03ecaa4b38a3fe937c89b154100d"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/SKILL.md",
+    "blob": "7ff56e4e40f4d4721deb4dbd313dca4ea2d398f8"
+  },
+  "SKILLS/upstream/godotprompter/skills/rendering-pipeline/references/graphics-settings.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/rendering-pipeline/references/graphics-settings.md",
+    "blob": "1d21331257916d6158daee09d42dde00cf3b268d"
+  },
+  "SKILLS/upstream/godotprompter/skills/save-load/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/save-load/SKILL.md",
+    "blob": "264f2cfe06d12e302157ebcc10a887f5e3f4e6d3"
+  },
+  "SKILLS/upstream/godotprompter/skills/save-load/references/save-architecture.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/save-load/references/save-architecture.md",
+    "blob": "fbd22b88d15c777c4ce134e086cf82e85b93c064"
+  },
+  "SKILLS/upstream/godotprompter/skills/responsive-ui/references/pixel-art-setup.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/responsive-ui/references/pixel-art-setup.md",
+    "blob": "63bd1cc394578dfe0a3df870fa9c88342adc034b"
+  },
+  "SKILLS/upstream/godotprompter/skills/scene-organization/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/scene-organization/SKILL.md",
+    "blob": "714f4e50ff3a182d7b292eef47482c9903c64b3f"
+  },
+  "SKILLS/upstream/godotprompter/skills/save-load/references/version-migration.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/save-load/references/version-migration.md",
+    "blob": "a0bcff645ba880f7670b1d0860e3dc4fd6c63cc3"
+  },
+  "SKILLS/upstream/godotprompter/skills/resource-pattern/references/sharing-vs-unique.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/resource-pattern/references/sharing-vs-unique.md",
+    "blob": "9fde628c5a8f31b87542f38417121fb798abe006"
+  },
+  "SKILLS/upstream/godotprompter/skills/save-load/references/configfile.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/save-load/references/configfile.md",
+    "blob": "80f82ba0e2d5dddd2d401f9bc587b2d2f33cd2a5"
+  },
+  "SKILLS/upstream/godotprompter/skills/responsive-ui/references/dpi-scaling.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/responsive-ui/references/dpi-scaling.md",
+    "blob": "facfdff5604323c2a19219ca57ed2aa8ffb10ce5"
+  },
+  "SKILLS/upstream/godotprompter/skills/save-load/references/json-saves.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/save-load/references/json-saves.md",
+    "blob": "1db392e017e36d892f709c4b4e07458a913462cd"
+  },
+  "SKILLS/upstream/godotprompter/skills/responsive-ui/references/adaptive-layouts.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/responsive-ui/references/adaptive-layouts.md",
+    "blob": "5ffb20f8df66864516314925d39ba84c9dca58c0"
+  },
+  "SKILLS/upstream/godotprompter/skills/responsive-ui/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/responsive-ui/SKILL.md",
+    "blob": "a15428e599c7025f04adcdc49e5c3d64e14d8865"
+  },
+  "SKILLS/upstream/godotprompter/skills/responsive-ui/references/mobile.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/responsive-ui/references/mobile.md",
+    "blob": "9f34f61dbe8f8aa902b1fc920c4061b712433acd"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/SKILL.md",
+    "blob": "2f51f1f170371dbbea9397015fe8a34771e5262a"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/post-processing.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/post-processing.md",
+    "blob": "9b99d8968eab14785b585854145a0dcdf5eb28b7"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/compositor-effects.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/compositor-effects.md",
+    "blob": "1cb3ff67b4138838fe095fc163fe7686c088ab6e"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/stencil-buffer.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/stencil-buffer.md",
+    "blob": "f5dce74de0d1f8f1bbdb6668632a1bf883700ff0"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/shader-baker.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/shader-baker.md",
+    "blob": "6bfe50b5571ef2438bc525783b1323eefec9fe3f"
+  },
+  "SKILLS/upstream/godotprompter/skills/state-machine/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/state-machine/SKILL.md",
+    "blob": "759bb728c77c98884caf18a84172670a27daf262"
+  },
+  "SKILLS/upstream/godotprompter/skills/terrain3d/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/terrain3d/SKILL.md",
+    "blob": "54d10458845d439ffb79b703863c61c370ff04f9"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/visual-shaders.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/visual-shaders.md",
+    "blob": "75d1d07b43cc5b65f66fcf7bc18659675405f1c8"
+  },
+  "SKILLS/upstream/godotprompter/skills/terrain3d/references/foliage-and-navigation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/terrain3d/references/foliage-and-navigation.md",
+    "blob": "4054e359e7b9131e50485dfd5358cd215ec8d0dc"
+  },
+  "SKILLS/upstream/godotprompter/skills/state-machine/references/hierarchical-and-parallel.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/state-machine/references/hierarchical-and-parallel.md",
+    "blob": "603952d2655ad3ccf4fa9c5b144d81bbeb8c4e71"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/3d-shader-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/3d-shader-recipes.md",
+    "blob": "c988ec2554199d1471aef5668c6f9798ace4c5a2"
+  },
+  "SKILLS/upstream/godotprompter/skills/shader-basics/references/2d-shader-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/shader-basics/references/2d-shader-recipes.md",
+    "blob": "5114461cb80fdd751d7cfea1402f483ca8762976"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/SKILL.md",
+    "blob": "ba6758e278a6c40891c78641cfda82d88d0cde9d"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/copilot-tools.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/copilot-tools.md",
+    "blob": "debd3f4e39f3a14561a902113a44223b349ef95f"
+  },
+  "SKILLS/upstream/godotprompter/skills/tween-animation/references/common-recipes.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/tween-animation/references/common-recipes.md",
+    "blob": "8010e1eac3b563933e95399d745f70bd3d8eca98"
+  },
+  "SKILLS/upstream/godotprompter/skills/tween-animation/references/looping-and-signals.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/tween-animation/references/looping-and-signals.md",
+    "blob": "8b60db1df5a1d4f72ded1de7733867997d4a8553"
+  },
+  "SKILLS/upstream/godotprompter/skills/tween-animation/references/property-tweener-modifiers.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/tween-animation/references/property-tweener-modifiers.md",
+    "blob": "0cdf4f0c80e72057673746bcb52df342ab462150"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/gemini-tools.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/gemini-tools.md",
+    "blob": "3bb06f1480600bd9246957679a8792dc92b93945"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/codex-tools.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/codex-tools.md",
+    "blob": "8137ceb47e9dd9b5d94475e43d0e837a88bea083"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/antigravity-tools.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/antigravity-tools.md",
+    "blob": "4ce19e0d4cede444eb18a453038b74ba10e324f0"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/cursor-tools.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/cursor-tools.md",
+    "blob": "d82f1f645eef254a36056b4612ce297a8ea58aea"
+  },
+  "SKILLS/upstream/godotprompter/skills/terrain3d/references/importing-and-bulk-edits.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/terrain3d/references/importing-and-bulk-edits.md",
+    "blob": "13e93333d899a05394ca501ad9bd1993018d0835"
+  },
+  "SKILLS/upstream/godotprompter/skills/tween-animation/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/tween-animation/SKILL.md",
+    "blob": "b8e5034cb6adddffc3eeb2147d8c07554fa1b6c2"
+  },
+  "SKILLS/upstream/godotprompter/skills/tween-animation/references/lifecycle.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/tween-animation/references/lifecycle.md",
+    "blob": "7eafbb2d8176bf93a50a1bc2ca52fb0befe228b5"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-export/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-export/SKILL.md",
+    "blob": "6d03894933fa51fc2f855b1f53580628b2ea180d"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-services/references/websocket-client.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-services/references/websocket-client.md",
+    "blob": "282c8e90350cdf7793b0b6475d4fd2fcbe3f9887"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-services/references/rest-client-patterns.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-services/references/rest-client-patterns.md",
+    "blob": "3fe2193f3fbcff2d564e3c09f1edd256566f9342"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-services/references/downloads-and-uploads.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-services/references/downloads-and-uploads.md",
+    "blob": "76e358069cde67e2cac99a3e8f2dec6ba25ef086"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/installation.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/installation.md",
+    "blob": "dba81f4c2e5f2b05675e76efb9eb7d79c13284a6"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-export/references/hosting.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-export/references/hosting.md",
+    "blob": "51474358e497c540c5fefe02f57dd174c45abff6"
+  },
+  "SKILLS/upstream/godotprompter/skills/using-godot-prompter/references/skill-index.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/using-godot-prompter/references/skill-index.md",
+    "blob": "dc2a2a2e0d62dbb790acb9485e5bb6c25a7a9645"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/SKILL.md",
+    "blob": "e3bf003df91d905c1b1c99ec88d85bec483e19cd"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-export/references/javascript-bridge.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-export/references/javascript-bridge.md",
+    "blob": "93f5ff1f6b2861acdd183c88892c4a301d48a754"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/godot-4-5-features.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/godot-4-5-features.md",
+    "blob": "6b5c9536c84b09fb77e64dc9982fea374dd308d3"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/controllers-and-input.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/controllers-and-input.md",
+    "blob": "e45aa91c35374e73bcaa932b40e872ee9cfbb938"
+  },
+  "SKILLS/upstream/godotprompter/skills/web-services/SKILL.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/web-services/SKILL.md",
+    "blob": "0cdefd894ddb9f713dd18cb321fefb130152037e"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/spatial-entities.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/spatial-entities.md",
+    "blob": "da31c0cc8a1a4a6c39fe42d1237f1d1d6d306e63"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/godot-4-7-features.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/godot-4-7-features.md",
+    "blob": "6fceb57d74a8f62ce7cedcbe522d7fe5e2edc27a"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/hand-tracking.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/hand-tracking.md",
+    "blob": "eb92acaedd7f27557116e9fd50a3a314e23c38ab"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/grabbing-objects.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/grabbing-objects.md",
+    "blob": "13638e61202b941106e8dc66c9b621499cc011ff"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/xr-ui.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/xr-ui.md",
+    "blob": "3f5bf2b540fb1999c60af64481bf4b58002283ef"
+  },
+  "SKILLS/upstream/godotprompter/skills/xr-development/references/passthrough.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/xr-development/references/passthrough.md",
+    "blob": "c44a8cd9af3289c04690ec0915b86b0353136047"
+  },
+  "SKILLS/upstream/godotprompter/README.md": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "README.md",
+    "blob": "a2b7ca12b97566c0c67121e1268013efc516f150"
+  },
+  "SKILLS/upstream/godotprompter/LICENSE": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "LICENSE",
+    "blob": "f5058316879cd83ed9ee5eec4cb1a180479ffa38"
+  },
+  "SKILLS/upstream/godotprompter/skills/index.json": {
+    "repo": "jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "path": "skills/index.json",
+    "blob": "13f2a8940b0a3ee3a206fad12ebc2369809e15c8"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/SKILL.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/SKILL.md",
+    "blob": "bd0a6d47a995d655501db76d570f9a53bfaeab32"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/LICENSE": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/LICENSE",
+    "blob": "15770f9c8fb91aa409c90aff11d97ce40f797941"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/agents/openai.yaml": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/agents/openai.yaml",
+    "blob": "8dab1205eff14b00e0c4a5b6324e214e24c5e729"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/references/system-design.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/references/system-design.md",
+    "blob": "c045177098f49d72712d22e5e66ace711edf54a0"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/references/playtesting.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/references/playtesting.md",
+    "blob": "1fadc39a2422f72c6f64781a5f4630c02dd69ddb"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/game-designer/references/teaching-feedback.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/game-designer/references/teaching-feedback.md",
+    "blob": "13f9866baa7fb22f1a8de5e35d4ec61066917fec"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/godot-gamedev/SKILL.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/godot-gamedev/SKILL.md",
+    "blob": "0263a40380d02cb0176e04261dc27381de3753eb"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/godot-gamedev/LICENSE": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/godot-gamedev/LICENSE",
+    "blob": "15770f9c8fb91aa409c90aff11d97ce40f797941"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/godot-gamedev/agents/openai.yaml": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/godot-gamedev/agents/openai.yaml",
+    "blob": "79d8fc2ebd9455e9fa926cb3ebffc8ecd6b49f53"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/godot-gamedev/references/verification.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/godot-gamedev/references/verification.md",
+    "blob": "c2e0b2aecf24e7867f5e23bfe96af97d2218e04e"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/SKILL.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/SKILL.md",
+    "blob": "8bfeca60efa3c7457e8a19fc37e48999ffca6caa"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/blender_exec.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/blender_exec.py",
+    "blob": "bae3abf1fc280b81e67025650f63cc264380e5d9"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/bpy_lib.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/bpy_lib.py",
+    "blob": "2a3d01f4c381a414c223368944e8577a2a9b801e"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/LICENSE": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/LICENSE",
+    "blob": "15770f9c8fb91aa409c90aff11d97ce40f797941"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/bg_verify.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/bg_verify.py",
+    "blob": "534eeff2f09fd6d5bfa7a4573e5486cac881ae29"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/agents/openai.yaml": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/agents/openai.yaml",
+    "blob": "dbb1e64d68faba3bb2d26e23c7ee9c90cf8ca059"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/connection.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/connection.md",
+    "blob": "ec30af9cd1434db97d2ac2b5e786f354107c7398"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/mixamo.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/mixamo.md",
+    "blob": "89c87aa2f6747f695aa2316831631bc886f8d317"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/verify_glb.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/verify_glb.py",
+    "blob": "9419b4c2fb8a03b16088af1703f4b5c68ffa5791"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/from-reference.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/from-reference.md",
+    "blob": "5ed6b67c8d43e5bb6a671be3044fdc9c3517a049"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/texture-cleanup.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/texture-cleanup.md",
+    "blob": "ab4d2fa8fc50b81f46959e88ee6e3253df901ada"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/vehicles.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/vehicles.md",
+    "blob": "c04013ddf8f5de8b21cd8fad7cc0fbbe63fe9f1e"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/blender_mcp_stdio.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/blender_mcp_stdio.py",
+    "blob": "880790eae608f7703a306515cd718be4e6d649d3"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/hard-surface.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/hard-surface.md",
+    "blob": "e964eb4162a5cf0da5dd1c53df47616907c0bc85"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/maps_post.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/maps_post.py",
+    "blob": "8bae8e7e9f355a3c75eeb5f1ae177e309c68d182"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/characters.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/characters.md",
+    "blob": "27050161af960c3aa416f151794a90d3c3939258"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/scripts/selftest_bg.py": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/scripts/selftest_bg.py",
+    "blob": "d6bfc3e2a6687f1b617f0fc37ba241550e3ddbdf"
+  },
+  "SKILLS/upstream/gamedev-skills/skills/blender-game-assets/references/preview-and-fbx.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "skills/blender-game-assets/references/preview-and-fbx.md",
+    "blob": "f56e88b87c4bf7f4f06bcb5e710daeebb055c3cf"
+  },
+  "SKILLS/upstream/godot-skills/skills/godot-project-organization/SKILL.md": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "skills/godot-project-organization/SKILL.md",
+    "blob": "2012cfde1b2f6abfd3fd443e5936554aa65f2adf"
+  },
+  "SKILLS/upstream/godot-skills/skills/godot-project-organization/references/patterns.md": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "skills/godot-project-organization/references/patterns.md",
+    "blob": "4427add948f67e77fa74df8e881b8ca936270a94"
+  },
+  "SKILLS/upstream/godot-skills/skills/godot-project-organization/references/folders.md": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "skills/godot-project-organization/references/folders.md",
+    "blob": "58482779f4850a38ec41d208e272158eb9638687"
+  },
+  "SKILLS/upstream/godot-skills/skills/godot-project-organization/scripts/audit_project.py": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "skills/godot-project-organization/scripts/audit_project.py",
+    "blob": "9a81343ed03f1044b94338f2ae7115a9e314dd8e"
+  },
+  "SKILLS/upstream/gamedev-skills/LICENSE": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "LICENSE",
+    "blob": "15770f9c8fb91aa409c90aff11d97ce40f797941"
+  },
+  "SKILLS/upstream/gamedev-skills/README.md": {
+    "repo": "setcodes/gamedev-skills",
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "path": "README.md",
+    "blob": "06bc24af90119bd18d55debd10ca58f74810ae0b"
+  },
+  "SKILLS/upstream/godot-skills/LICENSE": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "LICENSE",
+    "blob": "7c483c609cb67aa96813a4f88010cd0ec735299e"
+  },
+  "SKILLS/upstream/godot-skills/README.md": {
+    "repo": "grndctrl/godot-skills",
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "path": "README.md",
+    "blob": "29610b89fcecbe12191ec4175e12899a1dd4d7d2"
+  }
+}

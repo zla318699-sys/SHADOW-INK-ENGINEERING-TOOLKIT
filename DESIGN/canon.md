@@ -1,0 +1,5 @@
+# Canon and production constraints
+- Fixed narrative: autonomous shadow is a dragon fragment; the warrior survived village destruction because of it. Revenge evolves into recovering what was lost. Teacher orchestrated awakening and masked observation; unmask in Nihilor; teacher final strongest boss. Dragon defeated, shadow lost. Guardian defeats restore them. No player-created legend.
+- Realms in order: تيراڤين، درازورا، نوكسيل، سيلورا، إجنار، بلوڤين، أنيڤورا، ميكاڤور، نيهيلور. One connected explorable realm each, unlock sequentially, return to healed places. Meaningful wounds, distinct healing, atmospheric side quests. Four-world group first.
+- Ink Wash: light paper and diluted environmental ink; moving dense black ink is exclusive to hero, shadow, dragon. Slash creates ink; shadow briefly anchors as bridge or barrier. No soundtrack. Third-person camera, PC input first, mobile adaptation later.
+- The exact wound/guard details and tuning not specified in plan remain proposals; ask rather than invent canon. All visuals and gameplay content original.

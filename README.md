@@ -1,2 +1,12 @@
 # SHADOW-INK-ENGINEERING-TOOLKIT
-Private Godot engineering toolkit for Shadow Ink — planning, reviewed skills, licenses and registries only.
+
+مستودع هندسي خاص، **ليس مشروع اللعبة**. Godot نهائيًا، Windows أولًا ثم Android؛ iOS مؤجل. لا موسيقى، لا بناء أسطورة اللاعب، قصة ثابتة، 9 عوالم.
+
+- [خطة البناء المعتمدة الأصلية](BUILD-PLAN/approved-plan.md) (معلومات التجارب السابقة من الملف وليست تحققًا منا).
+- [قواعد العمل](AGENTS.md) و[Claude Code](CLAUDE.md)
+- [التثبيت اليدوي المؤجل](MANUAL-SETUP.md)
+- [سجل الأدوات](REPOS/README.md)، [Plugins](PLUGINS/README.md)، [MCP](MCP-SERVERS/README.md)، [الأصول](ASSETS/README.md)، [الرخص](LICENSES/README.md)
+- [المهارات](SKILLS/README.md) و[المهارات المخصصة](CUSTOM-SKILLS/README.md)، [Activation catalog](REGISTRIES/activation.json)
+- [تقرير التدقيق](REGISTRIES/verification.md)
+
+لا تثبيت ولا إنشاء project.godot ولا كود لعبة. جميع ملفات upstream من GitHub مثبتة بالـcommit. المهارات محفوظة مرجعيًا فقط؛ التفعيل لاحقًا بإذن مستقل. لا تجعل كامل مكتبة المهارات ضمن السياق النشط.

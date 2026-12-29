@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Godot MCP",
+    "url": "https://github.com/Coding-Solo/godot-mcp",
+    "license": "MIT",
+    "commit": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+    "activity": "2026-04-16T23:36:55Z",
+    "dependencies": [
+      "Godot",
+      "Node.js >=18",
+      "npm"
+    ],
+    "status": "candidate_not_installed",
+    "compatibility": "4.8 untested"
+  }
+]

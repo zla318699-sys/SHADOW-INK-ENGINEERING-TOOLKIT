@@ -1,0 +1,5 @@
+# Vendor skill archive (inactive)
+- GodotPrompter v1.19.0: 60 actual SKILL.md and 222 catalogued reference files, MIT, pinned 2026-12-26. Imported read-only. Its 4.8 support is upstream-described, not independently executed. Catalog includes irrelevant C#, multiplayer, XR, web services; archived only. No session hooks, agents, plugin installers or dependency binaries installed.
+- Setcode: game-designer, godot-gamedev, blender-game-assets. First two suitable for future selective activation; Blender skill contains Meshy/Mixamo and Blender Lab MCP dependency, keep quarantined, no provider use. Included visible linked reference/script files; scripts never executed.
+- grndctrl: godot-project-organization. Reference only; audit script not run. MIT original notice retained (placeholder author in upstream).
+- Do not auto-discover all skills. See REGISTRIES/activation.json. This repository does not configure any agent. Use project rules over vendor templates; file dependencies need review at activation.

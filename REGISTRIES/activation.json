@@ -1,0 +1,123 @@
+{
+  "status": "NOT_INSTALLED",
+  "reviewed_on": "2026-12-29",
+  "engine": {
+    "name": "Godot",
+    "proposed_version": "4.8-stable",
+    "language": "GDScript",
+    "platforms": [
+      "Windows",
+      "Android (phase 7)"
+    ]
+  },
+  "policy": "Choose only task-relevant skills after separate permission; all upstream currently inactive. No hooks, no autoapprove, no external services.",
+  "godotprompter": {
+    "source": "https://github.com/jame581/GodotPrompter",
+    "commit": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b",
+    "license": "MIT",
+    "last_commit": "2026-12-26T19:03:05Z",
+    "upstream_claim": "4.8 checked by upstream",
+    "candidate_names": [
+      "godot-project-setup",
+      "godot-brainstorming",
+      "godot-code-review",
+      "godot-debugging",
+      "godot-optimization",
+      "godot-testing",
+      "scene-organization",
+      "gdscript-patterns",
+      "3d-essentials",
+      "player-controller",
+      "input-handling",
+      "state-machine",
+      "physics-system",
+      "camera-system",
+      "animation-system",
+      "particles-vfx",
+      "shader-basics",
+      "save-load",
+      "localization",
+      "ai-navigation",
+      "assets-pipeline",
+      "audio-system",
+      "godot-ui",
+      "responsive-ui",
+      "export-pipeline",
+      "mobile-development"
+    ],
+    "archive_only": [
+      "2d-essentials",
+      "ability-system",
+      "addon-development",
+      "beehave",
+      "component-system",
+      "csharp-godot",
+      "csharp-signals",
+      "dedicated-server",
+      "dependency-injection",
+      "dialogue-manager",
+      "dialogue-system",
+      "event-bus",
+      "gdextension",
+      "gdscript-advanced",
+      "godot-grill",
+      "godot-mentor",
+      "hud-system",
+      "inventory-system",
+      "limboai",
+      "math-essentials",
+      "multiplayer-basics",
+      "multiplayer-sync",
+      "multithreading",
+      "phantom-camera",
+      "popochiu",
+      "procedural-generation",
+      "rendering-pipeline",
+      "resource-pattern",
+      "terrain3d",
+      "tween-animation",
+      "using-godot-prompter",
+      "web-export",
+      "web-services",
+      "xr-development"
+    ],
+    "music_guides_disabled": true
+  },
+  "setcode": {
+    "candidate": [
+      "game-designer",
+      "godot-gamedev"
+    ],
+    "quarantined": [
+      "blender-game-assets"
+    ],
+    "commit": "096c224aa498a789fa99d476583029fcb9f538e1",
+    "license": "MIT"
+  },
+  "grndctrl": {
+    "candidate": [
+      "godot-project-organization"
+    ],
+    "commit": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+    "license": "MIT"
+  },
+  "custom": [
+    "shadow-ink-governance",
+    "ink-wash-art-direction",
+    "shadow-warrior-combat",
+    "ink-bridge-barrier",
+    "nine-worlds-design",
+    "guardian-boss-design",
+    "fixed-story-lore",
+    "original-character-animation",
+    "connected-world-streaming",
+    "third-person-camera",
+    "arabic-game-ui",
+    "local-save-progression",
+    "nature-audio-design",
+    "low-end-performance",
+    "game-asset-license-audit",
+    "godot-game-qa",
+    "windows-android-export"
+  ]
+}

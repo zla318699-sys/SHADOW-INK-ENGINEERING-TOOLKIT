@@ -1,0 +1,57 @@
+[
+  {
+    "name": "GUT",
+    "url": "https://github.com/bitwes/Gut",
+    "license": "MIT",
+    "notes": "Optional test tool; 9.7.1 docs 4.7.x; 4.8 not confirmed; gate on smoke test.",
+    "activity": "2026-08-18T14:28:41Z",
+    "observed_commit": "cf45f668709d988346e766afee916d4169a9283b",
+    "activation": "disabled",
+    "compatible_runtime": "not tested",
+    "priority": "optional"
+  },
+  {
+    "name": "Beehave",
+    "url": "https://github.com/bitbrain/beehave",
+    "license": "MIT",
+    "notes": "Optional behavior trees; native states first. 4.8 not confirmed.",
+    "activity": "2026-09-20T21:03:24Z",
+    "observed_commit": "fe589153fa780a3f88989578ceb5f539afffb7c2",
+    "activation": "disabled",
+    "compatible_runtime": "not tested",
+    "priority": "optional"
+  },
+  {
+    "name": "LimboAI",
+    "url": "https://github.com/limbonaut/limboai",
+    "license": "MIT claimed upstream; license file unresolved (excluded until read)",
+    "notes": "Optional AI; upstream 1.9.0 explicitly 4.8; no binary installed.",
+    "activity": "2026-12-21T10:41:47Z",
+    "observed_commit": "fb3ff803e97c0f0fd49f57c9b7ffb1f949f2c048",
+    "activation": "disabled",
+    "compatible_runtime": "not tested",
+    "priority": "optional"
+  },
+  {
+    "name": "Terrain3D",
+    "url": "https://github.com/TokisanGames/Terrain3D",
+    "license": "MIT",
+    "notes": "Optional terrain GDExtension; potential memory cost, no requirement; verify chosen build against 4.8 and renderer.",
+    "activity": "2026-12-27T20:54:50Z",
+    "observed_commit": "2d1bf6272afee3fc11f05051eb8289544d6cf922",
+    "activation": "disabled",
+    "compatible_runtime": "not tested",
+    "priority": "optional"
+  },
+  {
+    "name": "Dialogue Manager",
+    "url": "https://github.com/nathanhoad/godot_dialogue_manager",
+    "license": "MIT",
+    "notes": "Optional dialogue, fixed narrative only; version 4.3.0 upstream claims 4.6+; test 4.8.",
+    "activity": "2026-12-27T06:35:26Z",
+    "observed_commit": "e442efb740c7c210b6a589dafbb2ba2dfd81e599",
+    "activation": "disabled",
+    "compatible_runtime": "not tested",
+    "priority": "optional"
+  }
+]

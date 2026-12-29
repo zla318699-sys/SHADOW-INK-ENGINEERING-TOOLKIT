@@ -1,0 +1,20 @@
+[
+  {
+    "source": "Quaternius",
+    "url": "https://quaternius.com/faq.html",
+    "license": "CC0 or QAL per pack; CC0 only",
+    "status": "candidate"
+  },
+  {
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/license",
+    "license": "CC0 for published assets; item check",
+    "status": "candidate"
+  },
+  {
+    "source": "Kenney",
+    "url": "https://kenney.nl/assets",
+    "license": "item-specific check pending",
+    "status": "unapproved candidate"
+  }
+]
