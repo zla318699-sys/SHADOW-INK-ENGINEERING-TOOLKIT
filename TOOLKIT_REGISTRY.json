@@ -1,0 +1,532 @@
+{
+  "version": "2.0.0-draft",
+  "reviewed_on": "2026-12-30 Africa/Cairo",
+  "target": "Android first; Windows dev host; 7GB reported; full 3D stylized Ink Wash",
+  "engine_candidate": "Godot 4.8 stable standard; verify existing version and renderer",
+  "license_policy": "No paid software/services, card, expiring trial, or tokens. Never redistribute unknown licenses. Free tooling does not mean store distribution free.",
+  "tools": [
+    {
+      "id": "godot",
+      "name": "Godot standard",
+      "priority": "P0",
+      "license": "MIT",
+      "source": "https://godotengine.org/download/windows/",
+      "license_source": "https://godotengine.org/license/",
+      "requires": "4 GB simple editor; Vulkan 1.0 Mobile / OpenGL 3.3 Compatibility; 4.8 candidate, match existing version",
+      "fallback": "Godot headless/Compatibility; standard not .NET",
+      "repo": "godotengine/godot",
+      "executables": [
+        "godot.exe",
+        "godot*win*.exe",
+        "godot*.exe"
+      ],
+      "portable": true,
+      "review": "official-confirmed",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": "https://github.com/godotengine/godot/commit/b729a56c899680fdc5093270d727c5c8f31479a9",
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "git",
+      "name": "Git for Windows",
+      "priority": "P0",
+      "license": "GPL-2.0-only",
+      "source": "https://git-scm.com/download/win",
+      "license_source": "https://github.com/git/git",
+      "requires": "light CLI; existing portable Git preferred",
+      "fallback": "no remote login required for local history",
+      "repo": null,
+      "executables": [
+        "git.exe"
+      ],
+      "portable": true,
+      "review": "historical license; review package",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "priority": "P2",
+      "license": "GPL-3.0-or-later",
+      "source": "https://www.blender.org/download/",
+      "license_source": "https://www.blender.org/about/license/",
+      "requires": "8 GB minimum previously observed; 7 GB below minimum",
+      "fallback": "Godot native meshes for blockout; use existing licensed GLB; no simultaneous Godot",
+      "repo": null,
+      "executables": [
+        "blender.exe"
+      ],
+      "portable": false,
+      "review": "official page inaccessible this check; deferred",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "priority": "P2",
+      "license": "GPL-3.0",
+      "source": "https://krita.org/en/download/",
+      "license_source": "https://krita.org/en/download/",
+      "requires": "4 GB minimum, 16 GB recommended; only small textures",
+      "fallback": "Godot procedural gradients/noise; free portable download",
+      "repo": null,
+      "executables": [
+        "krita.exe"
+      ],
+      "portable": true,
+      "review": "official-confirmed",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "priority": "P3",
+      "license": "GPL (exact package license pending)",
+      "source": "https://inkscape.org/release/",
+      "license_source": "https://inkscape.org/about/license/",
+      "requires": "not measured; optional vector UI",
+      "fallback": "Godot Control nodes and small PNG; deferred",
+      "repo": null,
+      "executables": [
+        "inkscape.exe"
+      ],
+      "portable": false,
+      "review": "مش متأكد: exact license/package not freshly verified",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "priority": "P3",
+      "license": "GPL-3.0",
+      "source": "https://www.audacityteam.org/download/",
+      "license_source": "https://github.com/audacity/audacity",
+      "requires": "optional; edit short sounds offline",
+      "fallback": "Godot audio import; use original/CC0 nature effects only",
+      "repo": "audacity/audacity",
+      "executables": [
+        "audacity.exe"
+      ],
+      "portable": false,
+      "review": "historical license; verify package",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": "https://github.com/audacity/audacity/commit/997a7061bd6dfc947125a8637b5a9fdbae9cd2da",
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "material-maker",
+      "name": "Material Maker",
+      "priority": "P3",
+      "license": "MIT except separately marked files",
+      "source": "https://github.com/RodZill4/material-maker/releases",
+      "license_source": "https://github.com/RodZill4/material-maker",
+      "requires": "GPU dependent; no RAM minimum verified",
+      "fallback": "Krita small textures or Godot shaders",
+      "repo": "RodZill4/material-maker",
+      "executables": [
+        "material_maker.exe",
+        "material-maker.exe"
+      ],
+      "portable": false,
+      "review": "official-confirmed source; runtime untested",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": "https://github.com/RodZill4/material-maker/commit/bc8ed144edba4229d50913ad485664b7bc40b6af",
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "jdk",
+      "name": "Eclipse Temurin JDK 17",
+      "priority": "P1",
+      "license": "GPL-2.0 with Classpath Exception (OpenJDK; inspect distribution notices)",
+      "source": "https://adoptium.net/temurin/releases/?version=17",
+      "license_source": "https://adoptium.net/temurin/",
+      "requires": "JDK 17 recommended by Godot Android docs; Gradle can be heavy",
+      "fallback": "use existing supported JDK; match existing engine docs",
+      "repo": null,
+      "executables": [
+        "javac.exe"
+      ],
+      "portable": true,
+      "review": "official free and Godot recommendation confirmed",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "android-sdk",
+      "name": "Android SDK cmdline tools",
+      "priority": "P1",
+      "license": "Android SDK Terms plus component-specific licenses",
+      "source": "https://developer.android.com/studio#command-tools",
+      "license_source": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_android.html",
+      "requires": "CLI packages only; several GB possible, verify disk before download",
+      "fallback": "Godot 4.8 Setup Android Build prompts for approval; no emulator",
+      "repo": null,
+      "executables": [
+        "sdkmanager.bat",
+        "android.exe"
+      ],
+      "portable": false,
+      "review": "official-confirmed; manual license acceptance required",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "adb",
+      "name": "Android Platform Tools",
+      "priority": "P1",
+      "license": "Android SDK Terms plus component licenses",
+      "source": "https://developer.android.com/tools/releases/platform-tools",
+      "license_source": "https://developer.android.com/studio",
+      "requires": "light CLI; use physical phone with user-authorized USB debugging",
+      "fallback": "manual phone installation if ADB unavailable",
+      "repo": null,
+      "executables": [
+        "adb.exe"
+      ],
+      "portable": true,
+      "review": "official SDK route; version not checked",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "priority": "P0",
+      "license": "Proprietary service terms",
+      "source": "https://antigravity.google/",
+      "license_source": "https://antigravity.google/docs/skills/",
+      "requires": "existing user installation preferred; model availability/quota separate",
+      "fallback": "local Godot CLI; no paid model requirement",
+      "repo": null,
+      "executables": [
+        "Antigravity.exe",
+        "agy.exe"
+      ],
+      "portable": false,
+      "review": "official skill location confirmed; no guarantee model access",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "priority": "P4",
+      "license": "MIT + dependency notices",
+      "source": "https://nodejs.org/",
+      "license_source": "https://github.com/nodejs/node",
+      "requires": "only if approved local MCP; prefer existing version",
+      "fallback": "Godot CLI, no MCP",
+      "repo": null,
+      "executables": [
+        "node.exe"
+      ],
+      "portable": false,
+      "review": "reference only; not freshly license-audited",
+      "commercial_use": "For tooling, game outputs normally remain user-owned; inspect redistributed binaries/assets and required notices. No store fees included.",
+      "latest_observed": null,
+      "status": "NOT_INSTALLED; local presence unknown"
+    }
+  ],
+  "references": [
+    {
+      "id": "godot-demos",
+      "kind": "Repository",
+      "source": "https://github.com/godotengine/godot-demo-projects",
+      "license": "MIT; inspect individual assets",
+      "use": "Reference only: match engine stable branch; no wholesale copy",
+      "review": "verified source",
+      "latest_observed": "https://github.com/godotengine/godot-demo-projects/commit/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "noto-arabic",
+      "kind": "Asset/font",
+      "source": "https://github.com/notofonts/arabic",
+      "license": "OFL-1.1",
+      "use": "Arabic shaping; include OFL notice, verify individual font",
+      "review": "verified source",
+      "latest_observed": "https://github.com/notofonts/arabic/commit/f1ba474be91d6a5d2cfcc4374bb03cc5f1011088",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "poly-haven",
+      "kind": "Assets",
+      "source": "https://polyhaven.com/en/license",
+      "license": "CC0 for assets only",
+      "use": "Small texture/model downloads; no API scraping, verify item",
+      "review": "verified source",
+      "latest_observed": null,
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "kenney",
+      "kind": "Assets",
+      "source": "https://kenney.nl/assets",
+      "license": "CC0 claimed; item license mandatory",
+      "use": "Prototype only; official license page not accessible on this check",
+      "review": "BLOCKED pending item evidence",
+      "latest_observed": null,
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "superpowers",
+      "kind": "Agent skills",
+      "source": "https://github.com/obra/superpowers",
+      "license": "MIT claimed; check LICENSE at chosen commit",
+      "use": "Reference engineering workflows; inspect hooks and installation, no auto activation",
+      "review": "candidate; compatibility untested",
+      "latest_observed": "https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "gut",
+      "kind": "Godot plugin",
+      "source": "https://github.com/bitwes/Gut",
+      "license": "MIT",
+      "use": "GUT 9 for Godot 4; exact minor version matrix + smoke test required",
+      "review": "verified source; inactive",
+      "latest_observed": "https://github.com/bitwes/Gut/commit/cf45f668709d988346e766afee916d4169a9283b",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "jolt",
+      "kind": "Physics",
+      "source": "https://github.com/godot-jolt/godot-jolt",
+      "license": "MIT historically; exact version verify",
+      "use": "Prefer built-in physics where available, no duplicate extension",
+      "review": "candidate; inactive",
+      "latest_observed": "https://github.com/godot-jolt/godot-jolt/commit/7f225894706bb923e9ab9e9c73152b71880c5a83",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "godot-mcp",
+      "kind": "MCP server",
+      "source": "https://github.com/Coding-Solo/godot-mcp",
+      "license": "MIT historical registry",
+      "use": "Local stdio, optional Node; source/dependency audit; no auto approvals",
+      "review": "inactive; existing registry",
+      "latest_observed": "https://github.com/Coding-Solo/godot-mcp/commit/1209744fad78f3998f98c7394fd0f6ef50da5281",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "context7",
+      "kind": "MCP server",
+      "source": "https://github.com/upstash/context7",
+      "license": "Source license pending fresh check; service free tier with quota",
+      "use": "No private indexing or paid tier; no account/API setup. Official docs direct instead",
+      "review": "excluded by default: remote quota/service",
+      "latest_observed": "https://github.com/upstash/context7/commit/65ac339ddf799c02914a36870121e204a86fdd76",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    },
+    {
+      "id": "github-mcp",
+      "kind": "MCP server",
+      "source": "https://github.com/github/github-mcp-server",
+      "license": "MIT claimed; verify pinned LICENSE",
+      "use": "Would require existing authorized token/session; prefer local Git; no credential grants",
+      "review": "inactive, not needed",
+      "latest_observed": "https://github.com/github/github-mcp-server/commit/abadc771cdadacb4de16dc59dd8faf748ee82ab6",
+      "latest_date": null,
+      "status": "REFERENCE_ONLY",
+      "publish": "Check package/item licenses and preserve notices; no paid publishing assumed"
+    }
+  ],
+  "skills": [
+    {
+      "name": "si-android-first",
+      "description": "Plan mobile-first Godot architecture and Android acceptance for Shadow Ink.",
+      "source": "ANTIGRAVITY-SKILLS/si-android-first/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-touch-ink-gesture",
+      "description": "Design and test mobile finger-drawn ink and temporary shadow stabilization.",
+      "source": "ANTIGRAVITY-SKILLS/si-touch-ink-gesture/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-dragon-technical-art",
+      "description": "Design original lightweight 3D ink dragon rig and effects.",
+      "source": "ANTIGRAVITY-SKILLS/si-dragon-technical-art/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-mobile-shader-budget",
+      "description": "Review ink wash materials, paper grain and transparent VFX on mobile.",
+      "source": "ANTIGRAVITY-SKILLS/si-mobile-shader-budget/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-godot-architecture",
+      "description": "Implement modular Godot GDScript scene and resource contracts when authorized.",
+      "source": "ANTIGRAVITY-SKILLS/si-godot-architecture/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-gdscript-regression",
+      "description": "Design targeted GDScript tests and systematic debugging.",
+      "source": "ANTIGRAVITY-SKILLS/si-gdscript-regression/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-android-export-triage",
+      "description": "Diagnose APK export and launch on Android without emulator.",
+      "source": "ANTIGRAVITY-SKILLS/si-android-export-triage/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-asset-pipeline",
+      "description": "Build provenance-first lightweight original game assets.",
+      "source": "ANTIGRAVITY-SKILLS/si-asset-pipeline/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-resource-gate",
+      "description": "Protect weak Windows laptop from memory and disk pressure.",
+      "source": "ANTIGRAVITY-SKILLS/si-resource-gate/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-antigravity-workspace",
+      "description": "Use Antigravity workspace skills safely and selectively.",
+      "source": "ANTIGRAVITY-SKILLS/si-antigravity-workspace/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-gameplay-quality-gate",
+      "description": "Verify integrated gameplay rather than empty scene or placeholder claims.",
+      "source": "ANTIGRAVITY-SKILLS/si-gameplay-quality-gate/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    },
+    {
+      "name": "si-nature-haptics-mobile",
+      "description": "Implement nature-only audio and mobile vibration feedback when authorized.",
+      "source": "ANTIGRAVITY-SKILLS/si-nature-haptics-mobile/SKILL.md",
+      "compatible": [
+        "Antigravity (documented format)",
+        "Codex (format candidate)",
+        "Claude Code (format candidate)"
+      ],
+      "installed": false,
+      "runtime_tested": false,
+      "ownership": "original for user; private repository"
+    }
+  ],
+  "existing_registries": [
+    "REPOS/README.md",
+    "SKILLS/README.md",
+    "PLUGINS/README.md",
+    "MCP-SERVERS/README.md",
+    "REGISTRIES/activation.json",
+    "ASSETS/README.md",
+    "LICENSES/README.md"
+  ],
+  "checks": "Official docs verified when review says so; date null means not reverified; observed commit URLs are HEAD-search evidence not pinned releases; local installs and runtime NOT_TESTED."
+}

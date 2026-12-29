@@ -1,0 +1,2 @@
+# Safe setup scripts
+Windows PowerShell 5.1+; verify only inventories. Install defaults to audit; no network, admin, external account, EXE/MSI execution, PATH changes, game writes, silent license acceptance or credential access. Explicit Apply requires independent official hash and confirmation for ZIP staging, or explicit selection and confirmation for original text skills. Review unsigned script before running; do not bypass policy. Do not commit tools/ or .agents/skills/ staged content.
